@@ -1,0 +1,86 @@
+{
+  "username": "nodeneetesh",
+  "name": "NEETESH",
+  "role": "Competitive programmer and backend developer (Spring Boot)",
+  "location": "Bareilly, India",
+  "photo": {
+    "path": "profile/assets/photo.png",
+    "crop": { "left": 195, "top": 135, "size": 380 }
+  },
+  "about": [
+    { "msg": "feat: building backend projects with Java and Spring Boot", "date": "today" },
+    { "msg": "learn: system design and DSA for SDE interviews", "date": "this week" },
+    { "msg": "ship: url-shortener, a URL shortener project", "date": "last month" },
+    { "msg": "init: started BCA and my coding journey", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "siOpenjdk" },
+    { "name": "Spring Boot", "icon": "siSpringboot" },
+    { "name": "System Design", "icon": "line:system" },
+    { "name": "DSA", "icon": "line:dsa" },
+    { "name": "REST APIs", "icon": "line:api" },
+    { "name": "MySQL", "icon": "siMysql" },
+    { "name": "Git", "icon": "siGit" },
+    { "name": "GitHub", "icon": "siGithub" },
+    { "name": "LeetCode", "icon": "siLeetcode" },
+    { "name": "Postman", "icon": "siPostman" },
+    { "name": "Maven", "icon": "siApachemaven" },
+    { "name": "Docker", "icon": "siDocker" }
+  ],
+  "projects": [
+    {
+      "name": "url-shortener",
+      "url": "https://github.com/nodeneetesh/url-shortener",
+      "description": "A URL shortener that turns long links into short, shareable ones.",
+      "language": "Java",
+      "tags": ["url-shortener", "backend"]
+    },
+    {
+      "name": "dsa-solutions",
+      "url": "https://github.com/nodeneetesh?tab=repositories",
+      "description": "My solved DSA and LeetCode problems with notes on each approach.",
+      "language": "Java",
+      "tags": ["dsa", "leetcode", "algorithms"],
+      "sample": true
+    },
+    {
+      "name": "system-design-notes",
+      "url": "https://github.com/nodeneetesh?tab=repositories",
+      "description": "Notes and diagrams from my system design preparation.",
+      "language": "Markdown",
+      "tags": ["system-design", "notes"],
+      "sample": true
+    },
+    {
+      "name": "spring-boot-api",
+      "url": "https://github.com/nodeneetesh?tab=repositories",
+      "description": "A REST API built with Spring Boot, JPA and JWT authentication.",
+      "language": "Java",
+      "tags": ["spring-boot", "rest", "jwt"],
+      "sample": true
+    }
+  ],
+  "links": [
+    { "label": "Instagram", "text": "_deadly.exe", "url": "https://www.instagram.com/_deadly.exe/", "icon": "siInstagram" },
+    { "label": "GitHub", "text": "nodeneetesh", "url": "https://github.com/nodeneetesh", "icon": "siGithub" },
+    { "label": "LinkedIn", "text": "neetesh--kumar", "url": "https://www.linkedin.com/in/neetesh--kumar", "icon": "line:linkedin" },
+    { "label": "LeetCode", "text": "Nodeneetesh", "url": "https://leetcode.com/u/Nodeneetesh/", "icon": "siLeetcode" },
+    { "label": "Email", "text": "Nodeneetesh@gmail.com", "url": "mailto:Nodeneetesh@gmail.com", "icon": "siGmail" }
+  ],
+  "colors": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
